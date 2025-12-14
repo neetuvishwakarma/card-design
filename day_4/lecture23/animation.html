@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 100vh;
+            width: 100vw;
+            border: 5px solid black;
+        }
+        .box{
+            height: 80px;
+            width:  380px;
+            background-color: coral;
+            border: 3px solid black;
+            margin: 5px ;
+            border-radius: 5px;
+            position: relative;
+            /* animation-name: rightMovement; */
+            /* animation-duration: 4s; 
+            animation-iteration-count: 1; 
+            animation-delay: 1s;
+            animation-timing-function: linear;
+            animation-direction: alternate;
+            animation-fill-mode: both; */
+            /* @keyframes duration | easing-function | delay |
+iteration-count | direction | fill-mode | play-state | name */
+            animation: 3s ease-in-out 1s infinite alternate none running rightMovement;
+        }
+        @keyframes rightMovement {
+            from {
+                left: 0;
+                top : 0;
+            }
+            to{
+                top :0;
+                left : 1100px ; 
+            }
+
+        }
+        #circle{
+            height: 80px;
+            width:  80px;
+            background-color: lightblue;
+            border: 3px solid black;
+            margin: 5px ;
+            border-radius: 50%;
+            position: relative;
+            top: 250px;  ;
+            left: 50% ;
+            animation: moveCircle 10s ease-in-out 0s infinite alternate none running;
+        }
+         @keyframes moveCircle {
+            
+            0%{
+                top: 1%;
+                left: 5%;
+            }
+            25%{
+                top: 10%;
+                left: 50%;
+            }
+            40%{
+                top: 25%;
+                left: 40%;
+            }
+            60%{
+                top:60%;
+                left: 50%;
+            }
+        }
+        #box2{
+            height: 80px;
+            width:  380px;
+            background-color: lightgreen;
+            border: 3px solid black;
+            margin: 5px ;
+            border-radius: 5px;
+            position: relative;
+            animation: moveDown 3s ease-in-out 1s infinite alternate none running;
+        }
+         @keyframes moveDown {
+            from {
+                left: 1100px;
+                top : 440px;
+            }
+            to{
+                top :440px;
+                left : 0px ;
+            }
+        }  
+            
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+
+        </div>
+        <div id ="circle">
+            
+        </div>
+        <div id = "box2">
+
+        </div>
+    </div>
+</body>
+</html> 

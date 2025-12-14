@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>
+        Job Application Form
+    </h2>
+    <form>
+        <label for="Name">Name:</label>
+        <input type="text" id="Name" name="Name" placeholder="Enter your name">
+        <br></br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+        <br></br>   
+        <label for="phoneNumber">Phone Number:</label>
+        <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="Enter your phone number">
+        <br></br>
+        <label for="resume">Resume:</label>
+        <input type="file" id="resume" name="resume">
+        <br></br>
+        <label for="counter">Experience:</label>
+        <input type="number" name="counter" id="counter" placeholder="Years of Experience" min="0" max="50">
+        <br>   </br>
+        <fieldset>
+            <legend>skills</legend>
+            <label for="html">HTML</label>
+            <input type="checkbox" id="html" name="html">   
+            <label for="css">CSS</label>
+            <input type="checkbox" id="css" name="css">
+            <label for="js">JavaScript</label>
+            <input type="checkbox" id="js" name="js">
+        </fieldset>
+        <br></br>
+        <label for="HighestEducaion">Highest Education:</label>
+        <select name="HighestEducaion" id="HighestEducaion">
+            <option value="Bechlor's Degree"> Bechlor's Degree</option>
+            <option value="Master's Degree"> Master's Degree</option>
+            <option value="PhD"> PhD</option>   
+            <option value="Diploma"> Diploma</option>
+            <option value="High School"> High School</option>
+        </select>
+        <br></br>
+        <fieldset>
+            <legend>Availability</legend>
+            <label for="fullTime">Full-Time</label>
+            <input type="radio" name="radio" id="fullTime" >
+
+            <label for="PartTime">Part-Time</label>
+            <input type="radio" name="radio" id="PartTime" >
+        </fieldset>
+
+        <br></br>
+        <label for="Textarea1">Comments:</label>
+        <input type="textarea" name="Textarea1" id="Textarea1" cols="30" rows="5" placeholder="Write Your Comments"></input>
+        <br></br>
+    
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Complex Form</h2>
+    <form >
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your Full name">
+            <label for="Email">Email</label>
+            <input type="text" id="Email" name="Email" placeholder="Enter your Email">
+            <label for="Phone">Phone No</label>
+            <input type="tel" id="Phone" name="Phone" placeholder="Enter your Phone No">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob">
+            <span>Gender:</span>
+            
+            <input type="radio" id="male" name="radio" >
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="radio" >
+            <label for="female">Female</label>
+            <input type="radio" id="other" name="radio" >   
+            <label for="other">Other</label> 
+            <br>
+            <label for="country">Country</label>
+            <select name="country" id="country">
+                <option value="india">India</option>
+                <option value="usa">USA</option>
+                <option value="uk">UK</option>
+                <option value="australia">Australia</option>
+                <option value="canada">Canada</option>
+
+            </select>   
+
+
+        </fieldset>    
+<br>
+        <fieldset>
+            <legend>Adress </legend>
+            <label for="address1"> Street</label>
+            <input type="text" id="address1" name="address1" placeholder="Address Line 1">
+            <label for="city">City</label>
+            <input type="text" id="city" name="city" placeholder="City" >
+            <label for="state">State</label>
+            <input type="text" id="state" name="state" placeholder="State"> 
+            <label for="zip">Zip Code </label>
+            <input type="text" id="zip" name="zip" placeholder="Zip Code">
+
+
+
+
+
+        </fieldset>
+<br>
+        <fieldset>
+            <legend>Other information</legend>
+            <label for="Textarea1">Comment</label>
+            <input type="textarea" name="Textarea1" id="Textarea1" rows="5" cols="50" placeholder="Enter your additional information here"></input>
+            <label for="checkbox1">I Agree term and condition</label>
+            <input type="checkbox" id = checkbox1" name="checkbox1">
+        </fieldset>
+        <br>          
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</body>
+</html>

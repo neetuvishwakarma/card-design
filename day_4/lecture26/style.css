@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100vw;
+    height: 100vh;
+    overflow-x: none;
+    /* background-image: linear-gradient(45deg, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%); */
+    background-image: linear-gradient(to top, #a8edea 0%, #fed6e3 100%);
+}
+.navContainer{
+    width: 100vw;
+    /* background-color: cadetblue; */
+    /* background-image: linear-gradient(to top, #a18cd1 0%, #fbc2eb 100%); */
+    /* background-image: linear-gradient(to top, #d9afd9 0%, #97d9e1 100%); */
+    /* background-image: linear-gradient(to top, #fad0c4 0%, #ffd1ff 100%); */
+    background-image: linear-gradient(to top, #30cfd0 0%, #330867 100%);
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    width: 100%;
+    padding: 15px;
+}
+
+#navList{
+    width: 100%;
+    /* margin-left: 15px;
+    margin-right: 15px; */
+    list-style: none;
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+#navLogo{
+    font-size: 2.8rem;
+    color: white;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+#navItems{
+    display: flex;
+    gap: 40px;
+}
+
+.contentBox{
+    width: 70%;
+    margin: auto;
+    padding: 20px;
+    border: 2px solid black ;
+background-image: linear-gradient(to top, #cd9cf2 0%, #f6f3ff 100%);    /* background-color: aquamarine; */
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    box-shadow: 2px 2px 30px black;
+}
+
+.item{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.rightBox{
+    position: relative;
+    overflow: hidden;
+    transition: all  1s linear 0s;
+}
+.rightBox img{
+
+    height: 250px;
+    width: 200px;
+    /* background-color: #2CD8D5; */
+    border-radius: 20px;
+    transition: all  1s linear 0s;
+}
+.rightBox:hover{
+    transform: scale(1.1);
+    
+    
+}
+.leftBox{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 1.5rem;
+    
+}
+.leftBox h2{
+    font-size: 2rem;
+    text-decoration: underline;
+}.leftBox p{
+    text-align: justify;
+}   
+.leftBox h3{
+    font-size: 1.8rem;
+    text-decoration: underline;
+}   
+.incbox{
+    font-size: 0.7rem;
+}
+.RecBox{
+    font-size: 0.7rem;
+}
+.footerBox{
+    /* background-image: linear-gradient(to top, #a8edea 0%, #fed6e3 100%); */
+    /* background-image: linear-gradient(to top, #209cff 0%, #68e0cf 100%); */
+    background-image: linear-gradient(-225deg, #2CD8D5 0%, #C5C1FF 56%, #FFBAC3 100%);
+    color:white;
+    text-align: center;
+    min-height: 40px;
+
+}
+.footerBox p{
+    font-size: 1.5rem;
+    padding: 10px;
+}
+.rightBox .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0,0,0,0.5);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+
+}
+.rightBox:hover .overlay{
+    opacity: 1;
+    transition: all 0.4s linear 0s;
+}
+.rightBox .overlay span{
+    color: white;
+    font-size: 1.2rem;
+}
+    
